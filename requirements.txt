@@ -1,0 +1,5 @@
+# No third-party dependencies required for the core pipeline.
+# Optional (for semantic media decoding):
+# vosk>=0.3.45
+# opencv-python>=4.9
+# pytesseract>=0.3.10
